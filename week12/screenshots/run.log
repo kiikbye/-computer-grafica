@@ -1,0 +1,29 @@
+GPU:    Intel(R) UHD Graphics
+OpenGL: 3.3.0 - Build 31.0.101.4146
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week12/assets/container.png  512x512  channels: 3  ID: 1
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week12/assets/pattern.png  512x512  channels: 3  ID: 2
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week12/assets/logo.png  512x512  channels: 4  ID: 3
+tex1 = 1   tex2 = 2   logo = 3
+Controls: 30 vs 144 FPS, UV/blend rate and clamps: PASS
+Saved week12/screenshots\01-blend-0.png
+Saved week12/screenshots\02-blend-05.png
+Saved week12/screenshots\03-blend-1.png
+Saved week12/screenshots\04-broken-units.png
+Saved week12/screenshots\04b-broken-units-blend-1.png
+Broken bindings: unit0=2 unit1=0; blend0=pattern, blend1=black
+Saved week12/screenshots\05-wrong-id.png
+Wrong-ID experiment: tex1=1 tex2=2 texture2 sampler=2 (correct unit=1)
+Saved week12/screenshots\06-multiply.png
+Saved week12/screenshots\07-add.png
+Saved week12/screenshots\07b-clamp-add.png
+Saved week12/screenshots\08-decal.png
+Saved week12/screenshots\09-gradient.png
+Saved week12/screenshots\10-smoothstep.png
+Saved week12/screenshots\11-three-textures.png
+Saved week12/screenshots\12-auto-time-0.png
+Saved week12/screenshots\13-auto-time-pi2.png
+Saved week12/screenshots\14-per-face.png
+Saved week12/screenshots\14b-per-face-rear.png
+Saved week12/screenshots\15-rotating-logo.png
+Saved week12/screenshots\16-rear-faces.png
+Mesh CCW, sampler state and all captures: PASS

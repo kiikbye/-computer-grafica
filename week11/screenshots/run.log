@@ -1,0 +1,29 @@
+GPU:    Intel(R) UHD Graphics
+OpenGL: 3.3.0 - Build 31.0.101.4146
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week11/assets/container.png  512x512  channels: 3  ID: 1
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week11/assets/custom.png  512x512  channels: 4  ID: 2
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week11/assets/container.png  512x512  channels: 3  ID: 3
+Controls: 30 vs 144 FPS, UV/blend rate and clamps: PASS
+Saved week11/screenshots\01-basic.png
+Saved week11/screenshots\02-repeat.png
+Saved week11/screenshots\03-mirrored.png
+Saved week11/screenshots\04-clamp-edge.png
+Saved week11/screenshots\05-clamp-border.png
+Saved week11/screenshots\06-nearest.png
+Saved week11/screenshots\07-linear.png
+Saved week11/screenshots\08-no-mipmap.png
+Saved week11/screenshots\09-mipmap.png
+INVALID MAG experiment: glGetError=0x500, MAG remains=0x2601 (GL_LINEAR)
+Saved week11/screenshots\10a-invalid-mag-actual.png
+Saved week11/screenshots\10-black-cube.png
+Saved week11/screenshots\10b-fixed.png
+Saved week11/screenshots\11-uv-scale-4.png
+Saved week11/screenshots\12-custom-rgba.png
+Saved week11/screenshots\13-tint.png
+Saved week11/screenshots\14-flow-time-0.png
+Saved week11/screenshots\15-flow-time-5.png
+Saved week11/screenshots\16-floor-no-aniso.png
+Saved week11/screenshots\17-floor-aniso.png
+Saved week11/screenshots\18-rear-faces.png
+Anisotropy maximum: 16
+Mesh CCW + all captures: PASS

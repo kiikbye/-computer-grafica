@@ -21,6 +21,8 @@ computer_g/
 | [6](week6/README.md) | матрицы преобразования | `week6` |
 | [9](week9/README.md) | 7–8 апта негізіндегі MVP, depth/culling, LookAt камерасы | `week9` |
 | [10](week10/README.md) | Еркін камера, тінтуір, yaw/pitch және FOV | `week10` |
+| [11](week11/README.md) | Текстура, UV, орау, сүзгілер және mipmap; барлық қосымша тапсырмалар | `week11` |
+| [12](week12/README.md) | Бірнеше текстура, sampler unit, mix, alpha decal; барлық қосымша тапсырмалар | `week12` |
 
 ## Сборка
 

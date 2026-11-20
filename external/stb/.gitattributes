@@ -1,0 +1,2 @@
+# Preserve the exact upstream source bytes and ignore upstream whitespace style.
+*.h text eol=lf -whitespace

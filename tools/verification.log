@@ -1,0 +1,69 @@
+PASS week11: at least 20 actual captures
+PASS week11/01-basic.png: PNG 1280x800
+PASS week11/02-repeat.png: PNG 1280x800
+PASS week11/03-mirrored.png: PNG 1280x800
+PASS week11/04-clamp-edge.png: PNG 1280x800
+PASS week11/05-clamp-border.png: PNG 1280x800
+PASS week11/06-nearest.png: PNG 1280x800
+PASS week11/07-linear.png: PNG 1280x800
+PASS week11/08-no-mipmap.png: PNG 1280x800
+PASS week11/09-mipmap.png: PNG 1280x800
+PASS week11/10-black-cube.png: PNG 1280x800
+PASS week11/10a-invalid-mag-actual.png: PNG 1280x800
+PASS week11/10b-fixed.png: PNG 1280x800
+PASS week11/11-uv-scale-4.png: PNG 1280x800
+PASS week11/12-custom-rgba.png: PNG 1280x800
+PASS week11/13-tint.png: PNG 1280x800
+PASS week11/14-flow-time-0.png: PNG 1280x800
+PASS week11/15-flow-time-5.png: PNG 1280x800
+PASS week11/16-floor-no-aniso.png: PNG 1280x800
+PASS week11/17-floor-aniso.png: PNG 1280x800
+PASS week11/18-rear-faces.png: PNG 1280x800
+PASS week12: at least 19 actual captures
+PASS week12/01-blend-0.png: PNG 1280x800
+PASS week12/02-blend-05.png: PNG 1280x800
+PASS week12/03-blend-1.png: PNG 1280x800
+PASS week12/04-broken-units.png: PNG 1280x800
+PASS week12/04b-broken-units-blend-1.png: PNG 1280x800
+PASS week12/05-wrong-id.png: PNG 1280x800
+PASS week12/06-multiply.png: PNG 1280x800
+PASS week12/07-add.png: PNG 1280x800
+PASS week12/07b-clamp-add.png: PNG 1280x800
+PASS week12/08-decal.png: PNG 1280x800
+PASS week12/09-gradient.png: PNG 1280x800
+PASS week12/10-smoothstep.png: PNG 1280x800
+PASS week12/11-three-textures.png: PNG 1280x800
+PASS week12/12-auto-time-0.png: PNG 1280x800
+PASS week12/13-auto-time-pi2.png: PNG 1280x800
+PASS week12/14-per-face.png: PNG 1280x800
+PASS week12/14b-per-face-rear.png: PNG 1280x800
+PASS week12/15-rotating-logo.png: PNG 1280x800
+PASS week12/16-rear-faces.png: PNG 1280x800
+PASS mix(a,b,0.5) (max channel error=1)
+PASS broken units at blend=0 gives pattern (max channel error=0)
+PASS wrong ID at blend=1 equals empty-unit black result (max channel error=0)
+PASS LDR add and clamp-add agree (max channel error=0)
+PASS multiply arithmetic on cube (max channel error=2)
+PASS add arithmetic on cube (max channel error=1)
+PASS empty unit renders a black cube (max channel error=0)
+PASS invalid MAG leaves texture unchanged (max channel error=0)
+PASS fix restores original texture (max channel error=0)
+PASS incomplete mipmap renders a black cube (max channel error=0)
+PASS week11 06-nearest differs from 07-linear
+PASS week11 08-no-mipmap differs from 09-mipmap
+PASS week11 16-floor-no-aniso differs from 17-floor-aniso
+PASS week11 14-flow-time-0 differs from 15-flow-time-5
+PASS week12 09-gradient differs from 10-smoothstep
+PASS week11/container: 512x512 RGB
+PASS week11/custom: 512x512 RGBA
+PASS custom: transparent, opaque and intermediate alpha
+PASS week12/container: 512x512 RGB
+PASS week12/pattern: 512x512 RGB
+PASS week12/logo: 512x512 RGBA
+PASS logo: transparent, opaque and intermediate alpha
+PASS week11: C++ controls and renderer checks passed
+PASS week11: no unexpected errors
+PASS week12: C++ controls and renderer checks passed
+PASS week12: no unexpected errors
+
+67/67 checks passed
