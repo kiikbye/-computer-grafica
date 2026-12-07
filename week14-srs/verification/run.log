@@ -1,0 +1,12 @@
+GPU:    Intel(R) UHD Graphics
+OpenGL: 3.3.0 - Build 31.0.101.4146
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week14-srs/assets/container.png  512x512  channels: 3  ID: 1
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week14-srs/assets/container_specular.png  512x512  channels: 3  ID: 2
+GPU math (18 cases), mesh, toggles, FPS-independent scale: PASS
+Saved week14-srs/screenshots\01-stand.png
+Saved week14-srs/screenshots\02-phong.png
+Saved week14-srs/screenshots\03-blinn.png
+Saved week14-srs/screenshots\04-no-specmap.png
+Saved week14-srs/screenshots\05-no-attenuation.png
+Saved week14-srs/screenshots\06-spotlight.png
+Saved week14-srs/screenshots\07-closeup-E.png

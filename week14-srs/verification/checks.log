@@ -1,0 +1,61 @@
+PASS exactly seven required PNG screenshots
+PASS 01-stand: PNG, 1280x800
+PASS 02-phong: PNG, 1280x800
+PASS 03-blinn: PNG, 1280x800
+PASS 04-no-specmap: PNG, 1280x800
+PASS 05-no-attenuation: PNG, 1280x800
+PASS 06-spotlight: PNG, 1280x800
+PASS 07-closeup-E: PNG, 1280x800
+PASS overview equals Blinn baseline at identical time/camera
+PASS 02-phong: actual geometry pixels change outside HUD
+PASS 04-no-specmap: actual geometry pixels change outside HUD
+PASS 05-no-attenuation: actual geometry pixels change outside HUD
+PASS 06-spotlight: actual geometry pixels change outside HUD
+PASS attenuation OFF increases scene brightness
+PASS spotlight dims direct light outside cone
+PASS specular map OFF increases reflected intensity
+PASS 18 GPU math comparisons
+PASS shininess(4): independent reference
+PASS shininess(4): actual GPU value
+PASS shininess(16): independent reference
+PASS shininess(16): actual GPU value
+PASS shininess(32): independent reference
+PASS shininess(32): actual GPU value
+PASS shininess(128): independent reference
+PASS shininess(128): actual GPU value
+PASS shininess(256): independent reference
+PASS shininess(256): actual GPU value
+PASS attenuation(2): independent reference
+PASS attenuation(2): actual GPU value
+PASS attenuation(6): independent reference
+PASS attenuation(6): actual GPU value
+PASS attenuation(10): independent reference
+PASS attenuation(10): actual GPU value
+PASS attenuation(16): independent reference
+PASS attenuation(16): actual GPU value
+PASS attenuation(24): independent reference
+PASS attenuation(24): actual GPU value
+PASS spotlight(10): independent reference
+PASS spotlight(10): actual GPU value
+PASS spotlight(15): independent reference
+PASS spotlight(15): actual GPU value
+PASS spotlight(20): independent reference
+PASS spotlight(20): actual GPU value
+PASS RdotV(0): independent reference
+PASS RdotV(0): actual GPU value
+PASS NdotH(0): independent reference
+PASS NdotH(0): actual GPU value
+PASS Phong32(32): independent reference
+PASS Phong32(32): actual GPU value
+PASS Blinn32(32): independent reference
+PASS Blinn32(32): actual GPU value
+PASS equal_cutoffs(15): independent reference
+PASS equal_cutoffs(15): actual GPU value
+PASS container: RGB 512x512
+PASS container_specular: RGB 512x512
+PASS specular map distinguishes metal and wood
+PASS C++ GPU/mesh/toggle/FPS checks passed
+PASS video: H.264 1280x800
+PASS video: 36 seconds, 24 fps, 864 frames
+
+59/59 checks passed
