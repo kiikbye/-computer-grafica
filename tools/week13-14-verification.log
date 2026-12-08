@@ -1,0 +1,60 @@
+PASS week13: all mandatory and supplementary screenshots
+PASS week13/01-basic.png: PNG 1280x800
+PASS week13/02-light-moving.png: PNG 1280x800
+PASS week13/02b-light-moving.png: PNG 1280x800
+PASS week13/03-no-max.png: PNG 1280x800
+PASS week13/03a-with-max.png: PNG 1280x800
+PASS week13/04-wrong-normal.png: PNG 1280x800
+PASS week13/05-right-normal.png: PNG 1280x800
+PASS week13/06-ambient-0.png: PNG 1280x800
+PASS week13/06b-ambient-01.png: PNG 1280x800
+PASS week13/07-ambient-05.png: PNG 1280x800
+PASS week13/08-gouraud.png: PNG 1280x800
+PASS week13/09-phong.png: PNG 1280x800
+PASS week13/10-directional.png: PNG 1280x800
+PASS week13/11-colored.png: PNG 1280x800
+PASS week13/12-two-lights.png: PNG 1280x800
+PASS week13: renderer, mesh, dt and clamp checks
+PASS week13: normal vectors match hand calculation
+PASS week14: all mandatory and supplementary screenshots
+PASS week14/01-basic.png: PNG 1280x800
+PASS week14/02-phong.png: PNG 1280x800
+PASS week14/03-blinn.png: PNG 1280x800
+PASS week14/04-shin-2.png: PNG 1280x800
+PASS week14/05-shin-32.png: PNG 1280x800
+PASS week14/06-shin-256.png: PNG 1280x800
+PASS week14/07-light-moving.png: PNG 1280x800
+PASS week14/07b-light-moving.png: PNG 1280x800
+PASS week14/07c-light-moving.png: PNG 1280x800
+PASS week14/08-att-7.png: PNG 1280x800
+PASS week14/08b-att-20.png: PNG 1280x800
+PASS week14/09-att-100.png: PNG 1280x800
+PASS week14/09b-with-specmap.png: PNG 1280x800
+PASS week14/10-no-specmap.png: PNG 1280x800
+PASS week14/11-inverted-specmap.png: PNG 1280x800
+PASS week14/12-rubber.png: PNG 1280x800
+PASS week14/13-plastic.png: PNG 1280x800
+PASS week14/14-chrome.png: PNG 1280x800
+PASS week14/15-colored.png: PNG 1280x800
+PASS week14/16-two-lights.png: PNG 1280x800
+PASS week14/17-spotlight.png: PNG 1280x800
+PASS week14: renderer, mesh, dt and clamp checks
+PASS week14: normal vectors match hand calculation
+PASS week13: 04-wrong-normal vs 05-right-normal, actual scene pixels
+PASS week13: 08-gouraud vs 09-phong, actual scene pixels
+PASS week13: 02-light-moving vs 02b-light-moving, actual scene pixels
+PASS week13: 03-no-max vs 03a-with-max, actual scene pixels
+PASS week13: ambient 0 < 0.1 < 0.5
+PASS week13: max protects ambient
+PASS week13: fragment lighting recovers central maximum
+PASS week14: 02-phong vs 03-blinn, actual scene pixels
+PASS week14: 04-shin-2 vs 06-shin-256, actual scene pixels
+PASS week14: 07-light-moving vs 07b-light-moving, actual scene pixels
+PASS week14: 07b-light-moving vs 07c-light-moving, actual scene pixels
+PASS week14: 09b-with-specmap vs 10-no-specmap, actual scene pixels
+PASS week14: 10-no-specmap vs 11-inverted-specmap, actual scene pixels
+PASS week14: attenuation 7 < 20 < 100
+PASS week14: mask removal increases reflected light
+PASS hand calculation normal angle
+
+58/58 checks passed

@@ -1,0 +1,20 @@
+GPU:    Intel(R) UHD Graphics
+OpenGL: 3.3.0 - Build 31.0.101.4146
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week13/assets/container.png  512x512  channels: 3  ID: 1
+Saved week13/screenshots\01-basic.png
+Saved week13/screenshots\02-light-moving.png
+Saved week13/screenshots\02b-light-moving.png
+Saved week13/screenshots\03a-with-max.png
+Saved week13/screenshots\03-no-max.png
+Saved week13/screenshots\04-wrong-normal.png
+Saved week13/screenshots\05-right-normal.png
+Saved week13/screenshots\06-ambient-0.png
+Saved week13/screenshots\06b-ambient-01.png
+Saved week13/screenshots\07-ambient-05.png
+Saved week13/screenshots\08-gouraud.png
+Saved week13/screenshots\09-phong.png
+Saved week13/screenshots\10-directional.png
+Saved week13/screenshots\11-colored.png
+Saved week13/screenshots\12-two-lights.png
+Normal calculation: wrong=0.371391,0.928477 correct=0.928477,0.371391 angle=46.3972 degrees
+Mesh, capture, parameter rates and clamps: PASS

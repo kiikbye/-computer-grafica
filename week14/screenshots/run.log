@@ -1,0 +1,27 @@
+GPU:    Intel(R) UHD Graphics
+OpenGL: 3.3.0 - Build 31.0.101.4146
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week14/assets/container.png  512x512  channels: 3  ID: 1
+C:/Users/Kiikbay/Documents/Codex/2026-11-20/new-chat/work/computer-grafica/week14/assets/container_specular.png  512x512  channels: 3  ID: 2
+Saved week14/screenshots\01-basic.png
+Saved week14/screenshots\02-phong.png
+Saved week14/screenshots\03-blinn.png
+Saved week14/screenshots\04-shin-2.png
+Saved week14/screenshots\05-shin-32.png
+Saved week14/screenshots\06-shin-256.png
+Saved week14/screenshots\07-light-moving.png
+Saved week14/screenshots\07b-light-moving.png
+Saved week14/screenshots\07c-light-moving.png
+Saved week14/screenshots\08-att-7.png
+Saved week14/screenshots\08b-att-20.png
+Saved week14/screenshots\09-att-100.png
+Saved week14/screenshots\09b-with-specmap.png
+Saved week14/screenshots\10-no-specmap.png
+Saved week14/screenshots\11-inverted-specmap.png
+Saved week14/screenshots\12-rubber.png
+Saved week14/screenshots\13-plastic.png
+Saved week14/screenshots\14-chrome.png
+Saved week14/screenshots\15-colored.png
+Saved week14/screenshots\16-two-lights.png
+Saved week14/screenshots\17-spotlight.png
+Normal calculation: wrong=0.371391,0.928477 correct=0.928477,0.371391 angle=46.3972 degrees
+Mesh, capture, parameter rates and clamps: PASS
